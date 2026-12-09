@@ -18,8 +18,8 @@ To create a java program to read input and print length of the string in java.
  ```
 /*
 Program to implement a String and its Operations using Java
-Developed by: SHRI LEKSHMAN RIKHESH R
-RegisterNumber: 212224060249
+Developed by: DILLIGANESAN K
+RegisterNumber: 212224100014
 */
 ```
 
@@ -81,8 +81,8 @@ To develop a java program use append() method concatenates the given argument wi
  ```
 /*
 Program to implement a String Buffer using Java
-Developed by: SHRI LEKSHMAN RIKHESH R
-RegisterNumber: 212224060249
+Developed by: DILLIGANESAN K
+RegisterNumber: 212224100014
 */
 ```
 
@@ -144,8 +144,8 @@ To Create a java program use replace() method replaces the given String from the
  ```
 /*
 Program to implement a String Builder using Java
-Developed by: SHRI LEKSHMAN RIKHESH R
-RegisterNumber: 212224060249
+Developed by:DILLIGANESAN K
+RegisterNumber: 212224100014
 */
 ```
 
@@ -197,8 +197,8 @@ To create a java program using StringTokenizer class that tokenizes a string "My
  ```
 /*
 Program to implement a String Tokenizer using Java
-Developed by: SHRI LEKSHMAN RIKHESH R
-RegisterNumber: 212224060249
+Developed by: DILLIGANESAN K
+RegisterNumber: 212224100014
 */
 ```
 
